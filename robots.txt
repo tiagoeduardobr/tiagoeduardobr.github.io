@@ -1,0 +1,9 @@
+# robots.txt — GitHub Pages User Site (tiagoeduardobr.github.io)
+# Este arquivo fica na raiz do domínio e é válido para todos os project sites.
+# Referência: https://developers.google.com/search/docs/crawling-indexing/robots/intro
+
+User-agent: *
+Allow: /
+
+# Sitemaps de cada project site hospedado neste domínio
+Sitemap: https://tiagoeduardobr.github.io/salgados_da_elza/sitemap.xml
